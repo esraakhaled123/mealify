@@ -1,0 +1,190 @@
+
+
+/* sm */
+@media screen and (min-width: 0px) and (max-width: 700px) {
+   /* home---- */
+
+   .home_contect{
+    flex-direction: column-reverse;
+   }
+    .image , .info{
+   
+        width: 100%;
+    }
+    .image{
+        padding-top: 60px;
+    } 
+
+    .info{
+        text-align: center;
+        font-size: 16px;
+    }
+    .btn .btn1{
+        border-start-start-radius: 50px;
+    }
+
+  
+    
+    .btn1, .btn2 {
+        display: flex;
+        margin: 10px auto;
+    }
+
+
+    /* chefs */
+    
+.items{
+    flex-direction: column;
+}
+    .items .for_padding{
+        width: 100%;
+    }
+    /* chefs */
+ /* gallery */
+    .photo_gallery{
+        flex-direction: row;
+        height: auto;
+       }
+       .meal_num {
+        width: 100%;
+    }
+
+/* gallery */
+
+    /* contact */
+    .nam_email{
+        flex-direction: column;
+    } 
+    .padding ,.nam_email input{
+        width: 100%;
+    }
+    /* contact */
+
+
+    /* footer */
+    .footer_content{
+        flex-direction: column;
+    }
+
+    .section{
+        width: 100%;
+        padding: 0;
+    }
+
+    .flex_form{
+        display: flex;
+        flex-direction: column;
+    
+    }
+
+    .flex_form input ,.flex_form button{
+        width: 100%;
+        margin-bottom: 10px;
+    }
+    .flex_form button {
+       
+        margin-left:0px;
+    }
+        /* footer */
+
+}
+
+/* md */
+@media screen and (min-width: 700px) and (max-width: 1100px)  {
+
+
+    /* home---- */
+
+   .home_contect{
+    flex-direction: column-reverse;
+   }
+    .image , .info{
+   
+        width: 100%;
+    }
+    .image{
+        padding-top: 60px;
+    } 
+
+    .info{
+        text-align: center;
+        font-size: 16px;
+    }
+    .btn .btn1{
+        border-start-start-radius: 50px;
+    }
+
+  
+    
+    .btn1, .btn2 {
+        display: flex;
+        margin: 10px auto;
+    }
+
+
+      /* chefs */
+          
+    .items{
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: flex-start;
+    }
+        .items .for_padding{
+            width: 50%;
+        }
+       /* chefs */
+
+       /* gallery */
+       .photo_gallery{
+        height: 1900px;
+       }
+       .meal_num {
+        width: calc( calc( 100% - 20px ) / 2 );
+    }
+    /* gallery */
+
+    .order5{
+        order: 5;
+    }
+    .order6{
+        order: 6;
+    }
+    .order7{
+        order: 7;
+    }
+
+        /* contact */
+        .nam_email{
+            flex-direction: row;
+        } 
+        .nam_email input{
+            width: 49%;
+        }
+
+        .padding{
+            width: 50%;
+        }
+        /* contact */
+
+        
+    /* footer */
+    
+    .footer_content{
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .section{
+        width: 50%;
+    }
+    .subscribe{
+        order: 3;
+        width: 100%;
+    }
+
+ 
+        /* footer */
+}
+/* lg */
+
+
